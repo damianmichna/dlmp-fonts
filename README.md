@@ -1,12 +1,18 @@
 # dlmp Sans & dlmp Mono
 
-**Version 0.102** · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/schrift/archive/refs/tags/v0.102.zip) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
+**Version 0.102** · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/schrift/archive/refs/tags/v0.102.zip) · [Try the fonts](#try-the-fonts) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
+
+![dlmp Sans in German, Polish and Bulgarian alongside dlmp Mono letters, digits and dimensions](dlmp-Leseprobe-0.102.svg)
 
 **dlmp Sans** is a six-style family for letters, reports, invoices and technical drawings. **dlmp Mono** keeps every character the same width for identifiers, measurements and aligned columns. Both families support German, Polish and Bulgarian, including localized Cyrillic forms.
 
 ## Try the fonts
 
-Open [dlmp-Leseprobe-0.102.html](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/dlmp-Leseprobe-0.102.html) from the extracted ZIP or save the linked file and open it in your browser. The preview works offline with no font installation. Its controls are in German. Select **Englisch** for the English sample, click the upper text to type your own, and use **0.101 anzeigen** to compare versions.
+The interactive preview works offline without installing any fonts. GitHub displays the HTML source in the repository, so open the downloaded copy on your computer.
+
+1. [Download the ZIP](https://github.com/damianmichna/schrift/archive/refs/tags/v0.102.zip) and extract it.
+2. Open `dlmp-Leseprobe-0.102.html` from the extracted folder in your browser.
+3. Select **Englisch** for the English sample or click the upper text to type your own. Use **0.101 anzeigen** to compare versions.
 
 ## Download individual fonts
 
