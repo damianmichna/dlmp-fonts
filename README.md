@@ -1,6 +1,6 @@
 # dlmp Sans & dlmp Mono
 
-**Version 0.102** · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/schrift/archive/refs/tags/v0.102.zip) · [Try the fonts](#try-the-fonts) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
+**Version 0.102** · [Try the fonts](#try-the-fonts) · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/dlmp-fonts/archive/refs/heads/main.zip) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
 
 ![dlmp Sans in German, Polish and Bulgarian alongside dlmp Mono letters, digits and dimensions](dlmp-Leseprobe-0.102.svg)
 
@@ -8,11 +8,13 @@
 
 ## Try the fonts
 
-The interactive preview works offline without installing any fonts. GitHub displays the HTML source in the repository, so open the downloaded copy on your computer.
+**[Try your own text in the browser](https://damianmichna.github.io/dlmp-fonts/#en)** · No download or installation required.
 
-1. [Download the ZIP](https://github.com/damianmichna/schrift/archive/refs/tags/v0.102.zip) and extract it.
-2. Open `dlmp-Leseprobe-0.102.html` from the extracted folder in your browser.
-3. Select **Englisch** for the English sample or click the upper text to type your own. Use **0.101 anzeigen** to compare versions.
+Choose a sample, then click the text to edit it. Switch between dlmp Sans and dlmp Mono, change the style or adjust the size. Your text stays in your browser.
+
+[English](https://damianmichna.github.io/dlmp-fonts/#en) · [Deutsch](https://damianmichna.github.io/dlmp-fonts/#de) · [Polski](https://damianmichna.github.io/dlmp-fonts/#pl) · [Български](https://damianmichna.github.io/dlmp-fonts/#bg) · [Numbers and identifiers](https://damianmichna.github.io/dlmp-fonts/#code) · [Alphabets](https://damianmichna.github.io/dlmp-fonts/#abc)
+
+[![Reading room samples in English, German, Polish and Bulgarian set in dlmp Sans, followed by aligned amounts in dlmp Mono](dlmp-Textproben-0.102.svg)](https://damianmichna.github.io/dlmp-fonts/#en)
 
 ## Download individual fonts
 
@@ -20,17 +22,17 @@ For Windows, macOS and Ubuntu, choose **TTF**. OTF is an alternative desktop for
 
 | Family | Style | Weight | Desktop | Web |
 | --- | --- | ---: | --- | --- |
-| dlmp Sans | Light | 300 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Light.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Light.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Light.woff2) |
-| dlmp Sans | Regular | 400 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Regular.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Regular.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Regular.woff2) |
-| dlmp Sans | Medium | 500 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Medium.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Medium.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Medium.woff2) |
-| dlmp Sans | Semibold | 600 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Semibold.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Semibold.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Semibold.woff2) |
-| dlmp Sans | Bold | 700 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Bold.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Bold.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Bold.woff2) |
-| dlmp Sans | Italic | 400 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Sans-Italic.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Sans-Italic.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Italic.woff2) |
-| dlmp Mono | Regular | 400 | [TTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/TTF/dlmp-Mono-Regular.ttf) · [OTF](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/OTF/dlmp-Mono-Regular.otf) | [WOFF2](https://github.com/damianmichna/schrift/raw/refs/tags/v0.102/WOFF2/dlmp-Mono-Regular.woff2) |
+| dlmp Sans | Light | 300 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Light.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Light.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Light.woff2) |
+| dlmp Sans | Regular | 400 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Regular.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Regular.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Regular.woff2) |
+| dlmp Sans | Medium | 500 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Medium.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Medium.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Medium.woff2) |
+| dlmp Sans | Semibold | 600 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Semibold.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Semibold.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Semibold.woff2) |
+| dlmp Sans | Bold | 700 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Bold.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Bold.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Bold.woff2) |
+| dlmp Sans | Italic | 400 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Sans-Italic.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Sans-Italic.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Sans-Italic.woff2) |
+| dlmp Mono | Regular | 400 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/TTF/dlmp-Mono-Regular.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/OTF/dlmp-Mono-Regular.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.102/WOFF2/dlmp-Mono-Regular.woff2) |
 
 ## Installation
 
-The links download the files. Your operating system handles installation. If you already have version 0.101, remove or disable the old copies first. Both versions use the same family names. Reopen your apps after installation and look for **dlmp Sans** and **dlmp Mono** in the font menu.
+The links download the files. Your operating system handles installation. If you already have an earlier version, remove or disable it first to avoid duplicate family names. Reopen your apps after installation and look for **dlmp Sans** and **dlmp Mono** in the font menu.
 
 ### Windows
 
