@@ -1,10 +1,25 @@
 # dlmp Sans & dlmp Mono
 
-**Version 0.103** · [Try the fonts](#try-the-fonts) · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/dlmp-fonts/archive/refs/heads/main.zip) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
+**Version 0.103** · [Try the fonts](#try-the-fonts) · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/dlmp-fonts/archive/refs/heads/main.zip) · [Install all eight styles](#install-all-eight-styles)
 
 ![dlmp Sans in German, Polish and Bulgarian alongside dlmp Mono letters, digits and dimensions](dlmp-Leseprobe-0.103.svg)
 
 **dlmp Sans** is a seven-style family for letters, reports, invoices and technical drawings. **dlmp Mono** keeps every character the same width for identifiers, measurements and aligned columns. Both families support German, Polish, Bulgarian, Russian and Modern Greek.
+
+## Install all eight styles
+
+Choose one download for your system. Open the file and confirm installation. The Windows and macOS links use the same TrueType Collection. No extraction is needed.
+
+| System | One-click download | After downloading |
+| --- | --- | --- |
+| Windows | [**Windows · TTC**](https://github.com/damianmichna/dlmp-fonts/raw/refs/heads/main/Install/dlmp-0.103.ttc) | Right-click the file and choose **Install**. On Windows 11 you may need **Show more options**. |
+| macOS | [**macOS · TTC**](https://github.com/damianmichna/dlmp-fonts/raw/refs/heads/main/Install/dlmp-0.103.ttc) | Double-click the file and choose **Install** in Font Book. |
+| Linux · Ubuntu, Debian, Mint | [**Linux · DEB**](https://github.com/damianmichna/dlmp-fonts/raw/refs/heads/main/Install/fonts-dlmp_0.103-1_all.deb) | Open with your software installer and confirm **Install**. |
+| Linux · Fedora, openSUSE | [**Linux · RPM**](https://github.com/damianmichna/dlmp-fonts/raw/refs/heads/main/Install/dlmp-fonts-0.103-1.noarch.rpm) | Open with your package manager and confirm **Install**. |
+
+The Linux packages install system-wide and require administrator approval. They contain fonts and licenses only and are unsigned. If your system does not accept a package, use the [manual installation](#manual-installation). [SHA-256 checksums](https://github.com/damianmichna/dlmp-fonts/raw/refs/heads/main/Install/SHA256SUMS.txt)
+
+Use one installation method. Check for older or duplicate copies before upgrading, especially if you have fonts installed for both your account and the whole system. Reopen your apps and look for **dlmp Sans** and **dlmp Mono**.
 
 ## Try the fonts
 
@@ -22,7 +37,7 @@ For offline use, extract the ZIP and open `dlmp-Leseprobe-0.103.html` in your br
 
 ## Download individual fonts
 
-For Windows, macOS and Ubuntu, choose **TTF**. OTF is an alternative desktop format. Install just one format per style to avoid duplicate entries. WOFF2 is for websites.
+For Windows, macOS and Linux, choose **TTF**. OTF is an alternative desktop format. Install just one format per style to avoid duplicate entries. WOFF2 is for websites.
 
 | Family | Style | Weight | Desktop | Web |
 | --- | --- | ---: | --- | --- |
@@ -35,9 +50,9 @@ For Windows, macOS and Ubuntu, choose **TTF**. OTF is an alternative desktop for
 | dlmp Sans | Bold Italic | 700 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/TTF/dlmp-Sans-BoldItalic.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/OTF/dlmp-Sans-BoldItalic.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/WOFF2/dlmp-Sans-BoldItalic.woff2) |
 | dlmp Mono | Regular | 400 | [TTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/TTF/dlmp-Mono-Regular.ttf) · [OTF](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/OTF/dlmp-Mono-Regular.otf) | [WOFF2](https://github.com/damianmichna/dlmp-fonts/raw/refs/tags/v0.103/WOFF2/dlmp-Mono-Regular.woff2) |
 
-## Installation
+## Manual installation
 
-The links download the files. Your operating system handles installation. If you already have an earlier version, remove or disable it first to avoid duplicate family names. Reopen your apps after installation and look for **dlmp Sans** and **dlmp Mono** in the font menu.
+Use these instructions to install selected styles or to install from the [ZIP](https://github.com/damianmichna/dlmp-fonts/archive/refs/heads/main.zip). The ZIP includes the individual fonts and the three files for installing the whole family.
 
 ### Windows
 
@@ -56,7 +71,7 @@ The links download the files. Your operating system handles installation. If you
 
 For a single style, double-click its TTF file in Finder and select **Install**. [Apple’s Font Book guide](https://support.apple.com/guide/font-book/install-and-validate-fonts-fntbk1000/mac)
 
-### Ubuntu
+### Linux
 
 Extract the ZIP. To install all eight styles for your account, open a terminal in the extracted folder containing `TTF` and run the following commands. No administrator access is required.
 
