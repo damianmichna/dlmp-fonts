@@ -63,6 +63,25 @@ footer{padding-top:18px}
 @media(max-width:900px){.options{grid-column:span 2;flex-direction:row;justify-content:start;flex-wrap:wrap;gap:10px 24px}}
 @media(max-width:520px){.cyr .check{margin:4px 0}.tools{align-items:end}.options{gap:6px 12px}.label{display:block;font-size:13px}.cyr button{font-size:15px}}
 @media print{.cyr,#note{display:none}.pane{padding-bottom:4mm}.live{min-height:0}}
+.pair .split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
+.pair .split>div{min-width:0}
+.pair .split>div+div{position:relative}
+.pair .split>div+div:before{content:"";position:absolute;left:calc(-1 * clamp(10px,1.5vw,24px));top:0;bottom:0;border-left:1px solid var(--rule)}
+.caption{font-size:16px;font-weight:600;color:var(--green);margin:2px 0 8px}
+.letters{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));text-align:center;background:var(--sand);padding:.32em .15em;margin-bottom:14px;line-height:1.35;font-size:clamp(22px,2.38vw,32px)}
+.letters span{min-width:0}
+.pair .sample.live{min-height:1.42em}
+body:not(.pair) .paired{display:none}
+@media screen and (max-width:780px){
+  .pair .split{grid-template-columns:1fr}
+  .pair .split>div+div:before{display:none}
+  .letters{font-size:clamp(19px,5.6vw,29px)}
+}
+@media print{
+  .pair .split{gap:7mm}.pair .split>div+div:before{left:-3.5mm}
+  .caption,.letters{break-after:avoid}.letters{font-size:14pt}
+  .pair .pane{break-inside:avoid}
+}
 </style>
 </head>
 <body>
@@ -91,17 +110,29 @@ footer{padding-top:18px}
 <div class="cyr" role="group" aria-label="Formen der kyrillischen Buchstaben">
 <span>Kyrillisch</span>
 <button data-lang="auto">Automatisch</button><button data-lang="bg">BG</button><button data-lang="ru">RU</button>
-<label class="check" title="Aktiviert in 0.103 die bulgarischen Formen unabhängig von der Sprache."><input id="ss11" type="checkbox">Bulgarische Formen (ss11)</label>
+<button data-lang="both">BG und RU vergleichen</button>
+<label class="check" id="force" title="Aktiviert ab 0.103 die bulgarischen Formen unabhängig von der Sprache."><input id="ss11" type="checkbox">Bulgarische Formen (ss11)</label>
+
 </div>
 <p id="note" role="status" hidden></p>
 <section class="pane">
 <div class="headline"><h2 id="title"></h2>
 <p class="hint" id="help">Zum Bearbeiten in den Text klicken.</p></div>
-<div class="sample live" id="live" role="textbox" aria-label="Eigener Probentext" aria-describedby="help" contenteditable="plaintext-only" aria-multiline="true" spellcheck="false"></div>
+<div class="split">
+<div><div class="caption paired">BG · Bulgarische Formen</div><div lang="bg" class="paired letters sample"></div>
+<div class="sample live" id="live" role="textbox" aria-label="Eigener Probentext" aria-describedby="help" contenteditable="plaintext-only" aria-multiline="true" spellcheck="false"></div></div>
+<div class="paired"><div class="caption">RU · Russische Formen</div><div lang="ru" class="letters sample"></div>
+<div lang="ru" class="sample" id="ruLive"></div></div>
+</div>
 </section>
 <section class="pane" id="second" hidden>
-<div class="headline"><h2 id="title2"></h2><p class="hint">Übernimmt den Text von oben.</p></div>
-<div class="sample" id="copy"></div>
+<div class="headline"><h2 id="title2"></h2><p class="hint">Übernimmt den Text der ersten Version.</p></div>
+<div class="split">
+<div><div class="caption paired">BG · Bulgarische Formen</div><div lang="bg" class="paired letters sample"></div>
+<div class="sample" id="copy"></div></div>
+<div class="paired"><div class="caption">RU · Russische Formen</div><div lang="ru" class="letters sample"></div>
+<div lang="ru" class="sample" id="ruCopy"></div></div>
+</div>
 </section>
 </main>
 <footer><span>Dein Text bleibt in diesem Fenster. Alle Schriften sind eingebettet.</span><button type="button" id="reset">Beispiel zurücksetzen</button></footer>
@@ -119,13 +150,24 @@ const example = {
 const $ = id => document.getElementById(id)
 const drafts = {...example}
 const current = "0.103", previous = "0.102"
+const draft=Boolean($("ss12"))
+for(const row of document.querySelectorAll(".letters")){
+  for(const glyph of "ДЛФвгджзийклнптфцчшщъьюѝ"){
+    const cell=document.createElement("span")
+    cell.textContent=glyph
+    row.append(cell)
+  }
+}
 let choice = "de", sans = "400", lang = "auto"
+function mirror(){
+  for(const id of ["copy","ruLive","ruCopy"]) $(id).textContent=drafts[choice]
+}
 function choose(key){
   choice=key
   for(const node of document.querySelectorAll("nav button")) node.setAttribute("aria-pressed",String(node.dataset.key===key))
   $("live").textContent=drafts[key]
-  $("copy").textContent=drafts[key]
-  lang="auto"
+  mirror()
+  if(lang!=="both") lang="auto"
   $("ss11").checked=false
   update()
 }
@@ -134,30 +176,41 @@ function update(){
   const compare=$("compare").checked
   document.body.classList.toggle("mono",mono)
   $("style").disabled=mono
-  $("bi").disabled=old
-  const unavailable=!mono && old && sans==="bolditalic"
+  $("bi").disabled=old && !draft
+  const unavailable=!mono && $("bi").disabled && sans==="bolditalic"
   $("style").value=mono?"400":unavailable?"italic":sans
   const style=$("style").value
-  const newOnly=style==="bolditalic"
+  const boldItalic=style==="bolditalic"
+  const newOnly=boldItalic && !draft
   const italic=style.endsWith("italic")
   const size=Number($("size").value)
   $("grade").textContent=size.toLocaleString("de-DE")+" pt"
   const root=document.documentElement.style
   root.setProperty("--size",size+"pt")
-  root.setProperty("--weight",italic?(newOnly?"700":"400"):style)
+  root.setProperty("--weight",italic?(boldItalic?"700":"400"):style)
   root.setProperty("--angle",italic?"italic":"normal")
   root.setProperty("--kern",$("kern").checked?"normal":"none")
   const auto=({code:"de",abc:"bg"})[choice] || choice
   for(const node of document.querySelectorAll("[data-lang]")) node.setAttribute("aria-pressed",String(node.dataset.lang===lang))
-  $("ss11").disabled=old && !compare
+  const both=lang==="both"
+  document.body.classList.toggle("pair",both)
+  $("help").textContent=both?"Beim Bearbeiten ändert sich der Text in beiden Ansichten.":"Zum Bearbeiten in den Text klicken."
+  $("force").hidden=both
+  $("ss11").disabled=both || (old && !compare && !draft)
+  if(draft) $("ss12").disabled=old && !compare
   const force=$("ss11").checked && !$("ss11").disabled
-  const language=lang==="auto"?auto:lang
+  const language=both?"bg":lang==="auto"?auto:lang
   const desc=$("family").selectedOptions[0].text+" "+$("style").selectedOptions[0].text+" · "+$("grade").textContent
   for(const [sample,title,isOld] of [[$("live"),$("title"),old],[$("copy"),$("title2"),!old]]){
     sample.lang=language
-    sample.classList.toggle("old",isOld)
-    sample.style.fontFeatureSettings=force && !isOld ? '"ss11" 1' : "normal"
-    title.textContent=(isOld?previous:current)+"  ·  "+desc+(force && !isOld?" · ss11":"")
+    const set11=force && (!isOld || draft)
+    const set12=draft && !isOld && $("ss12").checked
+    const features=[set11 && '"ss11" 1',set12 && '"ss12" 1'].filter(Boolean)
+    for(const node of sample.closest(".split").querySelectorAll(".sample")){
+      node.classList.toggle("old",isOld)
+      node.style.fontFeatureSettings=features.join(", ") || "normal"
+    }
+    title.textContent=(isOld?previous:current)+"  ·  "+desc+(set11?" · ss11":"")+(set12?" · ss12":"")
   }
   $("second").hidden=!compare || newOnly
   const notes=[]
@@ -168,7 +221,7 @@ function update(){
 }
 $("live").addEventListener("input",()=>{
   drafts[choice]=$("live").innerText
-  $("copy").textContent=drafts[choice]
+  mirror()
 })
 for(const el of document.querySelectorAll("nav button")) el.addEventListener("click",()=>choose(el.dataset.key))
 for(const el of document.querySelectorAll("[data-lang]")) el.addEventListener("click",()=>{
@@ -179,13 +232,15 @@ for(const el of document.querySelectorAll("[data-lang]")) el.addEventListener("c
 $("reset").onclick=()=>{drafts[choice]=example[choice];choose(choice)}
 $("style").onchange=()=>{sans=$("style").value;update()}
 $("family").onchange=$("version").onchange=$("compare").onchange=$("ss11").onchange=$("kern").onchange=$("size").oninput=update
+if(draft) $("ss12").onchange=update
 $("print").onclick=()=>window.print()
 function start(){
   const key=location.hash.slice(1)
   if(key==="code") $("family").value="mono"
-  choose(Object.hasOwn(example,key)?key:"de")
+  choose(Object.hasOwn(example,key)?key:(draft?"bg":"de"))
 }
 const params=new URLSearchParams(location.search)
+if(params.get("formen")==="bg-ru" || (draft && !location.hash)) lang="both"
 if(params.get("v")===previous) $("version").value=previous
 if(params.get("vergleich")==="1") $("compare").checked=true
 if(params.get("stil")==="bolditalic") sans="bolditalic"

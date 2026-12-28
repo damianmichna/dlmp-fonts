@@ -1,6 +1,6 @@
 # dlmp Sans & dlmp Mono
 
-**Version 0.103** · [Try the fonts](#try-the-fonts) · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/dlmp-fonts/archive/refs/tags/v0.103.zip) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
+**Version 0.103** · [Try the fonts](#try-the-fonts) · [Download all fonts and the offline preview (ZIP)](https://github.com/damianmichna/dlmp-fonts/archive/refs/heads/main.zip) · [Windows](#windows) · [macOS](#macos) · [Ubuntu](#ubuntu)
 
 ![dlmp Sans in German, Polish and Bulgarian alongside dlmp Mono letters, digits and dimensions](dlmp-Leseprobe-0.103.svg)
 
@@ -10,9 +10,9 @@
 
 **[Try your own text in the browser](https://damianmichna.github.io/dlmp-fonts/#en)** · No download or installation required.
 
-Click a sample to edit it. Choose a family, style and size. The preview opens in **0.103**. Select **Beide Versionen** to see your text in 0.103 and 0.102 together. Use **BG** and **RU** to switch Cyrillic letterforms while keeping the same text. Your text stays in your browser.
+Click a sample to edit it. Choose a family, style and size. The preview opens in **0.103**. Select **Beide Versionen** to see your text in 0.103 and 0.102 together. Use **BG und RU vergleichen** to view the same words with Bulgarian and Russian letterforms side by side. Edit the first text to update both views. Your text stays in your browser.
 
-[Try Bold Italic](https://damianmichna.github.io/dlmp-fonts/?stil=bolditalic#en) · [Compare Bulgarian forms](https://damianmichna.github.io/dlmp-fonts/?vergleich=1#bg) · [Compare Modern Greek spacing](https://damianmichna.github.io/dlmp-fonts/?vergleich=1#el)
+[Try Bold Italic](https://damianmichna.github.io/dlmp-fonts/?stil=bolditalic#en) · [Compare Bulgarian and Russian forms](https://damianmichna.github.io/dlmp-fonts/?formen=bg-ru#bg) · [Compare Bulgarian versions](https://damianmichna.github.io/dlmp-fonts/?vergleich=1#bg) · [Compare Modern Greek spacing](https://damianmichna.github.io/dlmp-fonts/?vergleich=1#el)
 
 For offline use, extract the ZIP and open `dlmp-Leseprobe-0.103.html` in your browser. The preview includes both versions. The installation folders contain only 0.103.
 
